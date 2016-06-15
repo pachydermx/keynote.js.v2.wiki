@@ -1,5 +1,5 @@
 # Usage
-newState(matrix)
+newState(matrix) creates a new state with all kind of actions.
 
 ## matrix
 matrix is a dictionary which contains properties of a state.
