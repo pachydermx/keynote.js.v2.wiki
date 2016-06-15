@@ -11,6 +11,7 @@ object.anchors is a default position set which contains positions below.
 * bottom
 * bottom-right
 
+***
 
 * outer-top-left
 * outer-top
