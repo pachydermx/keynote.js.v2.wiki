@@ -1,7 +1,7 @@
 # Usage
 newState(matrix) creates a new state with all kind of actions.
 
-## matrix
+## Parameters
 matrix is a dictionary which contains properties of a state.
 
 There must be position and alpha properties in the matrix.
