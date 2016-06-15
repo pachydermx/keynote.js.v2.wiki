@@ -21,5 +21,5 @@ angle
 easing
 
 ## Callback Functions
-func_complete
-### func_complete will be executed after the state is switched to.
+### func_complete
+func_complete will be executed after the state is switched to.
