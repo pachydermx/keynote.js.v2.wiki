@@ -10,6 +10,8 @@ x_percent, x_delta, y_percent, y_delta
 ## Alpha
 alpha
 
+***
+
 elements below are optional information
 ## Size
 width_percent, width_delta, height_percent, height_delta
