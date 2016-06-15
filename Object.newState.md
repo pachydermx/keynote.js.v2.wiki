@@ -3,6 +3,7 @@ newState(matrix)
 
 ## matrix
 matrix is a dictionary which contains properties of a state.
+There must be position and alpha properties in the matrix.
 
 # Example
 `
