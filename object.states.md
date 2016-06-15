@@ -4,24 +4,22 @@ object.states is an array which contains all information about states of an obje
 # Properties
 elements in object.states must contains at least information below.
 
-## Position
+* Position
 x_percent, x_delta, y_percent, y_delta
 
-## Alpha
+* Alpha
 alpha
 
-***
-
 elements below are optional information
-## Size
+* Size
 width_percent, width_delta, height_percent, height_delta
 
-## Rotation
+* Rotation
 angle
 
-## Easing
+* Easing
 easing
 
-## Callback Functions
-### func_complete
-func_complete will be executed after the state is switched to.
+* Callback Functions
+
+**func_complete** will be executed after the state is switched to.
